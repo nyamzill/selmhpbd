@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учиха — Видео</title>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Georgia&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body class="page-uchiha">
+
+    <!-- Фоновый шаринган (декоративный) -->
+    <div class="sharingan-bg" aria-hidden="true">
+        <div class="sharingan">
+            <div class="sharingan-ring"></div>
+            <div class="sharingan-tomoe t1"></div>
+            <div class="sharingan-tomoe t2"></div>
+            <div class="sharingan-tomoe t3"></div>
+            <div class="sharingan-center"></div>
+        </div>
+    </div>
+
+    <!-- Символ Конохи на фоне -->
+    <div class="konoha-bg" aria-hidden="true">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 5 C25 5 8 20 8 45 C8 65 20 80 35 88 L35 95 L42 95 L42 88 C45 89 48 90 50 90 C52 90 55 89 58 88 L58 95 L65 95 L65 88 C80 80 92 65 92 45 C92 20 75 5 50 5 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path d="M35 30 Q50 15 65 30 Q50 25 35 30 Z" fill="currentColor"/>
+            <path d="M30 45 Q50 35 70 45 Q50 40 30 45 Z" fill="currentColor"/>
+            <path d="M40 60 Q50 55 60 60 Q50 58 40 60 Z" fill="currentColor"/>
+        </svg>
+    </div>
+
+    <!-- Кнопка на главную -->
+    <a href="index.html" class="naruto-home-btn" title="На главную">
+        <span class="naruto-home-icon"></span>
+        <span class="naruto-home-text">←</span>
+    </a>
+
+    <div class="uchiha-wrap">
+        <!-- Заголовок -->
+        <header class="uchiha-header">
+            <div class="uchiha-emblem">
+                <span class="emblem-fan"></span>
+            </div>
+            <h1 class="uchiha-title">Усычиха</h1>
+            <p class="uchiha-subtitle">УСЫСКЕ УСЫЧИХА</p>
+            <div class="uchiha-divider"></div>
+        </header>
+
+        <!-- Одно видео -->
+        <div class="video-single" id="videoSingle">
+            <div class="video-card" data-src="img/uchiha.mp4">
+                <video src="img/uchiha.mp4" muted playsinline preload="metadata"></video>
+                <div class="video-overlay">
+                    <div class="play-btn">▶</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модалка с видео -->
+    <div class="uchiha-modal" id="uchihaModal">
+        <div class="uchiha-modal-backdrop" id="uchihaBackdrop"></div>
+        <div class="uchiha-modal-content">
+            <button class="uchiha-close" id="uchihaClose">✕</button>
+            <video id="uchihaPlayer" controls playsinline preload="metadata"></video>
+        </div>
+    </div>
+
+    <script>
+        /* ===== Модалка видео ===== */
+        const modal = document.getElementById('uchihaModal');
+        const backdrop = document.getElementById('uchihaBackdrop');
+        const closeBtn = document.getElementById('uchihaClose');
+        const player = document.getElementById('uchihaPlayer');
+        const card = document.querySelector('.video-card');
+        const cardVideo = card.querySelector('video');
+
+        // Клик по карточке — открываем модалку
+        card.addEventListener('click', () => {
+            player.src = card.dataset.src;
+            modal.classList.add('show');
+            document.body.style.overflow = 'hidden';
+            const p = player.play();
+            if (p && p.catch) p.catch(() => {});
+        });
+
+        // При наведении — лёгкое превью (muted)
+        card.addEventListener('mouseenter', () => {
+            cardVideo.play().catch(() => {});
+        });
+        card.addEventListener('mouseleave', () => {
+            cardVideo.pause();
+            cardVideo.currentTime = 0;
+        });
+
+        function closeVideo() {
+            modal.classList.remove('show');
+            player.pause();
+            player.removeAttribute('src');
+            player.load();
+            document.body.style.overflow = '';
+        }
+
+        closeBtn.addEventListener('click', closeVideo);
+        backdrop.addEventListener('click', closeVideo);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('show')) closeVideo();
+        });
+
+        /* ===== Лёгкий параллакс шарингана за мышкой ===== */
+        const sharinganBg = document.querySelector('.sharingan-bg');
+        if (sharinganBg) {
+            document.addEventListener('mousemove', (e) => {
+                const x = (e.clientX / window.innerWidth - 0.5) * 20;
+                const y = (e.clientY / window.innerHeight - 0.5) * 20;
+                sharinganBg.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        }
+    </script>
+</body>
+
+</html>

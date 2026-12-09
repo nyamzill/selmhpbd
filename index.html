@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Днём Рождения!</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Dancing+Script:wght@400..700&family=Felipa&family=Great+Vibes&family=Momo+Signature&family=Monsieur+La+Doulaise&family=Pacifico&family=Press+Start+2P&family=Yuyu+Short&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Надпись-бумажка -->
+    <div class="paper-title">
+        <span>С Днём Рождения, Сэлмэня!</span>
+    </div>
+
+    <!-- ===== ТОРТ В СТИЛЕ УСАГИ + СВЕЧИ-КОРОВЫ «18» ===== -->
+    <div class="cake-section">
+        <div class="cake cake-usagi" id="cake">
+            <!-- Тарелка с объемным бликом -->
+            <div class="cake-plate"></div>
+
+            <!-- Полумесяц за тортом
+            <div class="usagi-moon" aria-hidden="true">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="moonGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%"  stop-color="#fffbe6"/>
+                            <stop offset="50%" stop-color="#ffe082"/>
+                            <stop offset="100%" stop-color="#f2b705"/>
+                        </linearGradient>
+                        <filter id="moonGlow" x="-50%" y="-50%" width="200%" height="200%">
+                            <feGaussianBlur stdDeviation="4" result="blur"/>
+                            <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                        </filter>
+                    </defs>
+                    <path d="M70 10 A45 45 0 1 0 70 90 A35 35 0 1 1 70 10 Z"
+                          fill="url(#moonGrad)" filter="url(#moonGlow)" stroke="#d4a574" stroke-width="1.5"/>
+                    <circle cx="85" cy="25" r="2" fill="#fff" opacity="0.8"/>
+                    <circle cx="20" cy="75" r="1.5" fill="#fff" opacity="0.6"/>
+                    <circle cx="75" cy="85" r="2.5" fill="#fff" opacity="0.9"/>
+                </svg>
+            </div> -->
+
+            <!-- Основное тело торта -->
+            <div class="cake-body">
+                <div class="cake-layer layer-top"></div>
+                <div class="cake-layer layer-mid"></div>
+                <div class="cake-layer layer-bottom"></div>
+                <div class="cake-drips"></div>
+
+                <!-- Декор: Лента, Звезды, Кристалл -->
+                <div class="usagi-ribbon"></div>
+                <div class="usagi-stars">
+                    <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span>
+                </div>
+                <!-- <div class="usagi-crystal" aria-hidden="true">
+                    <svg viewBox="0 0 40 60" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="crystalGrad" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%"  stop-color="#ffffff"/>
+                                <stop offset="40%" stop-color="#ffb3d9"/>
+                                <stop offset="100%" stop-color="#9d4edd"/>
+                            </linearGradient>
+                        </defs>
+                        <polygon points="20,0 38,18 32,58 8,58 2,18"
+                                 fill="url(#crystalGrad)" stroke="#7a4a12" stroke-width="1.5" stroke-linejoin="round"/>
+                        <polygon points="20,0 30,18 20,32 10,18" fill="#ffffff" opacity="0.6"/>
+                    </svg>
+                </div> -->
+            </div>
+
+            <!-- Свечи-коровы -->
+            <div class="candles">
+                <!-- Свеча «1» -->
+                <div class="candle candle-1" id="candle1">
+                    <div class="flame"></div>
+                    <svg class="cow-candle" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="cowBody1" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0%" stop-color="#fff" />
+                                <stop offset="100%" stop-color="#f0e6d2" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="32" y="40" width="36" height="150" rx="18" fill="url(#cowBody1)" stroke="#6b4c2a"
+                            stroke-width="3" />
+                        <ellipse cx="45" cy="85" rx="9" ry="14" fill="#2b1d10" opacity="0.85" />
+                        <ellipse cx="60" cy="130" rx="8" ry="11" fill="#2b1d10" opacity="0.85" />
+                        <ellipse cx="40" cy="165" rx="7" ry="10" fill="#2b1d10" opacity="0.85" />
+                        <path d="M40 40 Q30 20 35 10" stroke="#6b4c2a" stroke-width="4" fill="none"
+                            stroke-linecap="round" />
+                        <path d="M60 40 Q70 20 65 10" stroke="#6b4c2a" stroke-width="4" fill="none"
+                            stroke-linecap="round" />
+                        <ellipse cx="28" cy="45" rx="10" ry="6" fill="#ffccd5" stroke="#6b4c2a" stroke-width="2"
+                            transform="rotate(-20 28 45)" />
+                        <ellipse cx="72" cy="45" rx="10" ry="6" fill="#ffccd5" stroke="#6b4c2a" stroke-width="2"
+                            transform="rotate(20 72 45)" />
+                        <ellipse cx="50" cy="45" rx="24" ry="20" fill="url(#cowBody1)" stroke="#6b4c2a"
+                            stroke-width="3" />
+                        <circle cx="41" cy="42" r="3" fill="#2b1d10" />
+                        <circle cx="59" cy="42" r="3" fill="#2b1d10" />
+                        <circle cx="42" cy="41" r="1" fill="#fff" />
+                        <circle cx="60" cy="41" r="1" fill="#fff" />
+                        <ellipse cx="50" cy="53" rx="8" ry="5" fill="#ffccd5" stroke="#6b4c2a" stroke-width="1.5" />
+                        <circle cx="47" cy="53" r="1.5" fill="#6b4c2a" />
+                        <circle cx="53" cy="53" r="1.5" fill="#6b4c2a" />
+                        <path d="M45 60 L55 60 L50 66 Z" fill="#ff4d6d" />
+                        <circle cx="50" cy="62" r="2" fill="#fff" />
+                    </svg>
+                </div>
+
+                <!-- Свеча «8» -->
+                <div class="candle candle-8" id="candle8">
+                    <div class="flame"></div>
+                    <svg class="cow-candle" viewBox="0 0 100 200" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="cowBody8" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0%" stop-color="#fff" />
+                                <stop offset="100%" stop-color="#f0e6d2" />
+                            </linearGradient>
+                        </defs>
+                        <ellipse cx="50" cy="85" rx="32" ry="45" fill="url(#cowBody8)" stroke="#6b4c2a"
+                            stroke-width="3" />
+                        <ellipse cx="50" cy="155" rx="36" ry="45" fill="url(#cowBody8)" stroke="#6b4c2a"
+                            stroke-width="3" />
+                        <ellipse cx="50" cy="85" rx="14" ry="22" fill="#2b1d10" />
+                        <ellipse cx="50" cy="155" rx="16" ry="24" fill="#2b1d10" />
+                        <ellipse cx="35" cy="70" rx="6" ry="10" fill="#2b1d10" opacity="0.8" />
+                        <ellipse cx="65" cy="170" rx="7" ry="11" fill="#2b1d10" opacity="0.8" />
+                        <path d="M35 30 Q25 15 30 5" stroke="#6b4c2a" stroke-width="4" fill="none"
+                            stroke-linecap="round" />
+                        <path d="M65 30 Q75 15 70 5" stroke="#6b4c2a" stroke-width="4" fill="none"
+                            stroke-linecap="round" />
+                        <ellipse cx="22" cy="40" rx="10" ry="6" fill="#ffccd5" stroke="#6b4c2a" stroke-width="2"
+                            transform="rotate(-20 22 40)" />
+                        <ellipse cx="78" cy="40" rx="10" ry="6" fill="#ffccd5" stroke="#6b4c2a" stroke-width="2"
+                            transform="rotate(20 78 40)" />
+                        <ellipse cx="50" cy="45" rx="24" ry="20" fill="url(#cowBody8)" stroke="#6b4c2a"
+                            stroke-width="3" />
+                        <circle cx="41" cy="42" r="3" fill="#2b1d10" />
+                        <circle cx="59" cy="42" r="3" fill="#2b1d10" />
+                        <circle cx="42" cy="41" r="1" fill="#fff" />
+                        <circle cx="60" cy="41" r="1" fill="#fff" />
+                        <ellipse cx="50" cy="53" rx="8" ry="5" fill="#ffccd5" stroke="#6b4c2a" stroke-width="1.5" />
+                        <circle cx="47" cy="53" r="1.5" fill="#6b4c2a" />
+                        <circle cx="53" cy="53" r="1.5" fill="#6b4c2a" />
+                        <path d="M45 60 L55 60 L50 66 Z" fill="#ff4d6d" />
+                        <circle cx="50" cy="62" r="2" fill="#fff" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="cake-hint" id="cakeHint">дуй дуй и желание загадай!!</div>
+        </div>
+
+
+    </div>
+
+    <!-- ===== СЛОЙ С БУУЗАМИ ===== -->
+    <div class="buuza-layer" id="buuzaLayer"></div>
+
+    <!-- ===== МОДАЛКА С ПОЖЕЛАНИЕМ В БУУЗЕ ===== -->
+    <div class="buuza-modal" id="buuzaModal">
+        <div class="buuza-modal-backdrop" id="buuzaBackdrop"></div>
+        <div class="buuza-modal-content">
+            <button class="buuza-close" id="buuzaClose">✕</button>
+            <div class="buuza-modal-icon">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <ellipse cx="50" cy="75" rx="42" ry="12" fill="#d4a574" opacity="0.4" />
+                    <path d="M15 70 Q15 40 50 40 Q85 40 85 70 Q85 80 50 80 Q15 80 15 70 Z" fill="#fdf6e3"
+                        stroke="#b8862b" stroke-width="2.5" />
+                    <path d="M25 50 Q50 30 75 50" fill="none" stroke="#b8862b" stroke-width="2.5" />
+                    <path d="M50 40 L50 30" stroke="#b8862b" stroke-width="2.5" stroke-linecap="round" />
+                    <path d="M38 45 Q50 38 62 45" fill="none" stroke="#b8862b" stroke-width="2"
+                        stroke-linecap="round" />
+                    <ellipse cx="40" cy="62" rx="4" ry="3" fill="#f3b7c2" opacity="0.6" />
+                    <ellipse cx="60" cy="62" rx="4" ry="3" fill="#f3b7c2" opacity="0.6" />
+                </svg>
+            </div>
+            <h3 class="buuza-modal-title">деньрожденческий буузик!</h3>
+            <p class="buuza-modal-text" id="buuzaModalText"></p>
+        </div>
+    </div>
+
+    <!-- Колесо животных -->
+    <div class="wheel-wrap" id="wheelWrap">
+        <div class="wheel" id="wheel">
+            <div class="center"><span>🎂</span></div>
+        </div>
+    </div>
+
+    <!-- Popup животных -->
+    <div class="popup" id="popup">
+        <h3 id="popupTitle"></h3>
+        <p id="popupText"></p>
+        <div id="popupMedia"></div>
+    </div>
+
+    <!-- Кнопка конфети -->
+    <button class="confetti-btn" id="confettiBtn">поздравить!</button>
+
+    <!-- Слои для колобков / качающихся картинок / эффектов -->
+    <div class="kolobok-layer" id="kolobokLayer"></div>
+    <div class="sway-layer" id="swayLayer"></div>
+
+    <!-- Кнопки-переходы -->
+    <div class="nav-buttons">
+        <a href="page1.html" class="nav-btn">
+            <img src="img/kust.png" alt="Страница 1" draggable="false">
+        </a>
+        <a href="page2.html" class="nav-btn">
+            <img src="img/puzir.png" alt="Страница 2" draggable="false">
+        </a>
+    </div>
+
+    <!-- ===== ПИСЬМО-ОБЩЕЕ ПОСЛАНИЕ ===== -->
+    <div class="letter-section">
+        <div class="letter" id="letter">
+            <div class="letter-seal">💌</div>
+            <h2 class="letter-title">Сэлмэг, с днём рождения!</h2>
+            <div class="letter-body">
+                <p>Наша любимая сэлмэшка!</p>
+                <p>мы, великие носители волос под носом, собрались чтобы сказать тебе как мы тебя любим!</p>
+                <p>Бидэ будем всегда вместе, пусть нас и разделяют километры, очень любим нашу девочку с дацана!!</p>
+                <p>Ты всех и вся аура фармнешь в этом мире и словишь великий дзен :3</p>
+                <p class="letter-sign">с любовью,<br>твои усы 💛</p>
+            </div>
+            <div class="letter-photos">
+                <div class="photo-slot" data-label="Фото 1"></div>
+                <div class="photo-slot" data-label="Фото 2"></div>
+                <div class="photo-slot" data-label="Фото 3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Камни внизу -->
+    <div class="gems-bar" id="gemsBar"></div>
+
+    <!-- Слой эффектов (конфети/шарики) -->
+    <div class="fx-layer" id="fxLayer"></div>
+
+    <!-- Модалка с видео -->
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-backdrop" id="videoBackdrop"></div>
+        <div class="video-modal-content">
+            <button class="video-close" id="videoClose">✕</button>
+            <video id="videoPlayer" controls playsinline preload="metadata"></video>
+        </div>
+    </div>
+
+    <!-- Модалка для фото -->
+    <div class="photo-modal" id="photoModal">
+        <div class="photo-modal-backdrop" id="photoBackdrop"></div>
+        <div class="photo-modal-content">
+            <button class="video-close" id="photoClose">✕</button>
+            <img id="photoViewer" alt="">
+        </div>
+    </div>
+
+
+    <!-- Кнопка-колобки — фиксированная на фоне -->
+    <button class="kolobok-btn" id="kolobokBtn" title="Колобки!">●</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
